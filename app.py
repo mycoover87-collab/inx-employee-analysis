@@ -1,9 +1,8 @@
 import streamlit as st
 st.set_page_config(page_title='INX Employee Performance Analysis', layout='wide')
 st.title('INX Future Inc – Employee Performance Analysis')
-st.markdown('Full notebook logic converted for Streamlit hosting. Original notebook remains unchanged.')
 
-st.markdown(r'''# INX Future Inc – Employee Performance Analysis
+# INX Future Inc – Employee Performance Analysis
 ### Project Code: 10281 | IABAC Data Science Project
 
 ---
